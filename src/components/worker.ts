@@ -3,6 +3,7 @@ import {
     Gemma4ForConditionalGeneration,
     TextStreamer,
     load_image,
+    type ProgressCallback,
 } from "@huggingface/transformers";
 
 const model_id = "onnx-community/gemma-4-E4B-it-ONNX";
@@ -10,7 +11,7 @@ const model_id = "onnx-community/gemma-4-E4B-it-ONNX";
 class MyGemma {
     static instance: any = null;
 
-    static async getInstance(progress_callback: Function) {
+    static async getInstance(progress_callback: ProgressCallback) {
         if (this.instance === null) {
             let processor = await AutoProcessor.from_pretrained(model_id);
             let model = await Gemma4ForConditionalGeneration.from_pretrained(model_id, {
