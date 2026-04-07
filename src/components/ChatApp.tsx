@@ -1,7 +1,7 @@
 import { useEffect, useState, useRef } from "react";
 import { useParams, useNavigate, useOutletContext } from "react-router-dom";
 import { Box, Typography, LinearProgress, Paper, Backdrop, CircularProgress } from "@mui/material";
-import { getConversation, updateConversation, getConversations, type Conversation, type Message } from "../utils/storage";
+import { getConversation, updateConversation, getConversations, type Message } from "../utils/storage";
 import MessageInput from "./MessageInput";
 import { read_audio } from "@huggingface/transformers";
 import ReactMarkdown from "react-markdown";

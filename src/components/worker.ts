@@ -3,7 +3,6 @@ import {
     Gemma4ForConditionalGeneration,
     TextStreamer,
     load_image,
-    read_audio,
 } from "@huggingface/transformers";
 
 const model_id = "onnx-community/gemma-4-E4B-it-ONNX";

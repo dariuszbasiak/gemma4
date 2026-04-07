@@ -12,15 +12,16 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
+    "@huggingface/transformers": "^4.0.1",
     "@mui/icons-material": "^7.3.9",
     "@mui/material": "^7.3.9",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router-dom": "^7.14.0",
-    "uui": "^1.0.7",
-    "uuid": "^13.0.0",
     "react-markdown": "^9.0.1",
-    "remark-gfm": "^4.0.0"
+    "react-router-dom": "^7.14.0",
+    "remark-gfm": "^4.0.0",
+    "uui": "^1.0.7",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
